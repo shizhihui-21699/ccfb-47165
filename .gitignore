@@ -1,3 +1,10 @@
+# 构建产物
+out/
+*.class
+*.jar
+
+# 本地运行产物（output/ 下的报告为生成文件，保留在工作区供查看，故不忽略）
+# 环境与密钥
 .env
 .env.*
 !.env.example
@@ -16,3 +23,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
